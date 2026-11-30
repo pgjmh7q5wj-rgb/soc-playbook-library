@@ -1,44 +1,20 @@
 {
-  "Microsoft365Defender": {
-    "old": "4.6.40",
-    "new": "4.6.41",
-    "purpose": "Advanced Hunting – DEPRECACE 31.1.2027",
-    "changelog": []
-  },
-  "AbuseDB": {
-    "old": "1.1.8",
-    "new": "1.1.9",
-    "purpose": "IP reputation (AbuseIPDB)",
-    "changelog": []
-  },
   "CortexXDR": {
-    "old": "6.3.41",
-    "new": "6.3.42",
+    "old": "6.3.42",
+    "new": "6.3.43",
     "purpose": "XDR isolation, query",
     "changelog": []
   },
-  "CrowdStrikeFalcon": {
-    "old": "2.14.3",
-    "new": "2.14.5",
-    "purpose": "Falcon contain host",
-    "changelog": []
-  },
-  "SentinelOne": {
-    "old": "3.3.18",
-    "new": "3.3.19",
-    "purpose": "Isolate machine",
-    "changelog": []
-  },
   "Jira": {
-    "old": "3.3.47",
-    "new": "3.3.48",
+    "old": "3.3.48",
+    "new": "3.3.49",
     "purpose": "Create incident ticket",
     "changelog": []
   },
-  "Slack": {
-    "old": "3.8.28",
-    "new": "3.8.29",
-    "purpose": "Channel notifications",
+  "MicrosoftTeams": {
+    "old": "1.5.69",
+    "new": "1.5.70",
+    "purpose": "Alert notifications",
     "changelog": []
   }
 }
