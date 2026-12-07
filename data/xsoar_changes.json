@@ -1,20 +1,56 @@
 {
+  "Microsoft365Defender": {
+    "old": "4.6.41",
+    "new": "4.6.42",
+    "purpose": "Advanced Hunting – DEPRECACE 31.1.2027",
+    "changelog": []
+  },
+  "MicrosoftDefenderAdvancedThreatProtection": {
+    "old": "1.21.2",
+    "new": "1.21.3",
+    "purpose": "EDR isolation, ATP akce",
+    "changelog": []
+  },
+  "MicrosoftGraphSecurity": {
+    "old": "2.7.0",
+    "new": "2.7.1",
+    "purpose": "Náhrada M365Defender po deprecaci",
+    "changelog": []
+  },
+  "AbuseDB": {
+    "old": "1.1.9",
+    "new": "1.1.10",
+    "purpose": "IP reputation (AbuseIPDB)",
+    "changelog": []
+  },
   "CortexXDR": {
-    "old": "6.3.42",
-    "new": "6.3.43",
+    "old": "6.3.43",
+    "new": "6.3.45",
     "purpose": "XDR isolation, query",
     "changelog": []
   },
+  "CrowdStrikeFalcon": {
+    "old": "2.14.5",
+    "new": "2.14.8",
+    "purpose": "Falcon contain host",
+    "changelog": []
+  },
   "Jira": {
-    "old": "3.3.48",
-    "new": "3.3.49",
+    "old": "3.3.49",
+    "new": "3.3.50",
     "purpose": "Create incident ticket",
     "changelog": []
   },
   "MicrosoftTeams": {
-    "old": "1.5.69",
-    "new": "1.5.70",
+    "old": "1.5.70",
+    "new": "1.5.71",
     "purpose": "Alert notifications",
+    "changelog": []
+  },
+  "Slack": {
+    "old": "3.8.29",
+    "new": "3.8.30",
+    "purpose": "Channel notifications",
     "changelog": []
   }
 }
